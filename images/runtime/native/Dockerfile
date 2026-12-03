@@ -9,7 +9,7 @@
 # it — 282 shared objects, none of them zlib. Without this the binary dies at
 # exec with "error while loading shared libraries: libz.so.1". Staged from the
 # same Debian 12 the distroless image is built from, so the glibc matches.
-FROM debian:12-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc AS libs
+FROM debian:12-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS libs
 RUN set -eux; \
     mkdir -p /staging; \
     cp -a /usr/lib/*-linux-gnu/libz.so.1* /staging/
